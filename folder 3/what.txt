@@ -1,0 +1,9 @@
+Operating System Foundation:
+ Unix is a foundational operating system developed at Bell Labs in the late 1960s and early 1970s. It serves as the basis for many modern operating systems, including Linux and macOS.
+Multi-user and Multitasking:
+ Unix is designed to be a multi-user and multitasking system, allowing multiple users to access the system simultaneously and run multiple programs concurrently.
+Portability: 
+Originally written in C, Unix was designed for portability, meaning it can be easily adapted to run on various hardware architectures with minimal modifications.
+Hierarchical File System:
+ Unix utilizes a hierarchical file system, organizing all files and directories under a single "root" directory, represented by /. 
+

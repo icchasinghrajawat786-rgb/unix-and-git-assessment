@@ -1,0 +1,8 @@
+Definition:
+ HTML stands for HyperText Markup Language and is the standard markup language used for creating and structuring web pages.
+Purpose:
+ It defines the content and structure of web pages using a system of elements and tags that web browsers interpret and display.
+Markup Language, Not Programming Language:
+ HTML is a markup language, meaning it uses tags to annotate text and other content to define its structure and meaning, rather than providing programmatic logic or functionality.
+Core of Web Pages:
+ HTML forms the fundamental building block of virtually all web pages, providing the basic framework for content organization
